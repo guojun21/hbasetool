@@ -1,0 +1,5 @@
+kazoo==2.9.0
+happybase==1.2.0
+thrift==0.13.0
+thrift-sasl==0.4.3
+
