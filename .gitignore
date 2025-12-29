@@ -36,3 +36,6 @@ go.work
 *.swo
 *~
 
+node_modules/
+*.log
+*.pyc
